@@ -11,12 +11,15 @@ Usage:
 
 
 Quickstart:
+```
 python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
 python tone_generator.py
+```
 
-A few things you can try in interactive mode: 
+A few things you can try in interactive mode:
+```
 > 440              # standard A - sanity check it's working
 > 440 2            # 2 seconds instead of 5
 > vol 0.15         # turn it down for high frequencies
@@ -24,3 +27,4 @@ A few things you can try in interactive mode:
 > b 150 6          # theta range - drowsy/meditative
 > b 200 20         # beta range - alert/focused
 > devices          # if QC headphones aren't the default output
+```
